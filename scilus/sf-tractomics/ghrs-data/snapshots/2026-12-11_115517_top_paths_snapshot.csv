@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/scilus/sf-tractomics,17,9
+/scilus/sf-tractomics/tree/main,5,3
+/scilus/sf-tractomics/blob/dev/nextflow.config,5,1
+/scilus/sf-tractomics/blob/main/nextflow.config,4,2
+/scilus/sf-tractomics/tree/dev,4,2
+/scilus/sf-tractomics/pulls,3,2
+/scilus/sf-tractomics/branches,3,1
+/scilus/sf-tractomics/blob/main/CITATIONS.md,2,2
+/scilus/sf-tractomics/issues,2,1
+/scilus/sf-tractomics/blob/TEMPLATE/nextflow.config,1,1
