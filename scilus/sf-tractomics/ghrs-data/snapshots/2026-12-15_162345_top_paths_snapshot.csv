@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/scilus/sf-tractomics,17,10
+/scilus/sf-tractomics/pulls,4,2
+/scilus/sf-tractomics/tree/dev,3,2
+/scilus/sf-tractomics/tree/main,3,2
+/scilus/sf-tractomics/blob/main/CITATIONS.md,2,2
+/scilus/sf-tractomics/blob/main/README.md,2,2
+/scilus/sf-tractomics/blob/main/nextflow.config,2,2
+/scilus/sf-tractomics/tree/main/conf,2,2
+/scilus/sf-tractomics/tree/main/modules,2,2
+/scilus/sf-tractomics/blob/main/conf/gpu.config,2,1
