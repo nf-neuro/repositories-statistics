@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/scilus/sf-pediatric,4,4
+/scilus/sf-pediatric/activity,4,1
+/scilus/sf-pediatric/tree/main/modules/local,4,1
+/scilus/sf-pediatric/blob/main/.gitattributes,2,2
+/scilus/sf-pediatric/blob/main/README.md,2,2
+/scilus/sf-pediatric/tree/main/modules,2,1
+/scilus/sf-pediatric/blob/0.2.0/CITATIONS.md,1,1
+/scilus/sf-pediatric/blob/main/.github/CONTRIBUTING.md,1,1
+/scilus/sf-pediatric/blob/main/subworkflows/local/segmentation/segmentation.nf,1,1
+/scilus/sf-pediatric/issues/19,1,1
